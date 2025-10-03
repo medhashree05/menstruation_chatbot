@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Firebase / Google Cloud secrets
+firebase_admin_config.json
+.firebase_admin_config.json
+.firebase_config.json
+
+# System / IDE
+.DS_Store
+.vscode/
+.idea/
