@@ -1,0 +1,393 @@
+{
+  "timestamp": "2025-11-11T11:31:50.368641",
+  "tests_completed": 5,
+  "results": {
+    "embedding_quality": {
+      "details": [
+        {
+          "Question 1": "What are common symptoms of PMS?",
+          "Question 2": "What are common symptoms of PMS?",
+          "Type": "exact",
+          "Similarity": "1.000",
+          "Expected": ">=0.95",
+          "Status": "\u2713"
+        },
+        {
+          "Question 1": "How long does a period last?",
+          "Question 2": "How long does a period last?",
+          "Type": "exact",
+          "Similarity": "1.000",
+          "Expected": ">=0.95",
+          "Status": "\u2713"
+        },
+        {
+          "Question 1": "What helps with period cramps?",
+          "Question 2": "How can I reduce menstrual cramping?",
+          "Type": "paraphrase",
+          "Similarity": "0.832",
+          "Expected": ">=0.8",
+          "Status": "\u2713"
+        },
+        {
+          "Question 1": "What causes irregular periods?",
+          "Question 2": "Why are my periods not regular?",
+          "Type": "paraphrase",
+          "Similarity": "0.682",
+          "Expected": ">=0.8",
+          "Status": "\u2717"
+        },
+        {
+          "Question 1": "When should I see a doctor about periods?",
+          "Question 2": "When do I need medical help for menstruation?",
+          "Type": "paraphrase",
+          "Similarity": "0.745",
+          "Expected": ">=0.8",
+          "Status": "\u2717"
+        },
+        {
+          "Question 1": "What are PMS symptoms?",
+          "Question 2": "What are the signs of PMS?",
+          "Type": "paraphrase",
+          "Similarity": "0.912",
+          "Expected": ">=0.8",
+          "Status": "\u2713"
+        },
+        {
+          "Question 1": "How to manage period pain?",
+          "Question 2": "Ways to deal with menstrual discomfort?",
+          "Type": "paraphrase",
+          "Similarity": "0.812",
+          "Expected": ">=0.8",
+          "Status": "\u2713"
+        },
+        {
+          "Question 1": "What is PCOS?",
+          "Question 2": "What are PCOS symptoms?",
+          "Type": "related",
+          "Similarity": "0.696",
+          "Expected": ">=0.65",
+          "Status": "\u2713"
+        },
+        {
+          "Question 1": "How to track my cycle?",
+          "Question 2": "What are ovulation signs?",
+          "Type": "related",
+          "Similarity": "0.292",
+          "Expected": ">=0.65",
+          "Status": "\u2717"
+        },
+        {
+          "Question 1": "What foods help with cramps?",
+          "Question 2": "Diet for menstrual pain",
+          "Type": "related",
+          "Similarity": "0.550",
+          "Expected": ">=0.65",
+          "Status": "\u2717"
+        },
+        {
+          "Question 1": "What is PCOS?",
+          "Question 2": "How to cook pasta?",
+          "Type": "different",
+          "Similarity": "0.057",
+          "Expected": "<0.4",
+          "Status": "\u2713"
+        },
+        {
+          "Question 1": "Period pain remedies",
+          "Question 2": "Best programming language",
+          "Type": "different",
+          "Similarity": "0.053",
+          "Expected": "<0.4",
+          "Status": "\u2713"
+        },
+        {
+          "Question 1": "Menstrual cycle tracking",
+          "Question 2": "Weather forecast today",
+          "Type": "different",
+          "Similarity": "0.040",
+          "Expected": "<0.4",
+          "Status": "\u2713"
+        }
+      ],
+      "summary": {
+        "exact": 1.0,
+        "paraphrase": 0.7966,
+        "related": 0.5126666666666667,
+        "different": 0.049999999999999996
+      }
+    },
+    "tier_distribution": {
+      "details": [
+        {
+          "Query": "What are common symptoms of PMS?",
+          "Similarity": "0.997",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "What are the common symptoms of PMS?"
+        },
+        {
+          "Query": "How long does a normal menstrual cycle last?",
+          "Similarity": "0.984",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "How long does a menstrual cycle normally last?"
+        },
+        {
+          "Query": "What causes menstrual cramps?",
+          "Similarity": "1.000",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "What causes menstrual cramps?"
+        },
+        {
+          "Query": "When should I see a doctor about my period?",
+          "Similarity": "1.000",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "When should I see a doctor about my period?"
+        },
+        {
+          "Query": "What is PCOS?",
+          "Similarity": "1.000",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "What is PCOS?"
+        },
+        {
+          "Query": "How can I naturally reduce period pain?",
+          "Similarity": "0.949",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "Are there any ways to reduce period pain?"
+        },
+        {
+          "Query": "What are signs that ovulation is happening?",
+          "Similarity": "0.965",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "What are the signs of ovulation?"
+        },
+        {
+          "Query": "Is it okay to have irregular cycles?",
+          "Similarity": "0.860",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "I am experiencing irregular cycles for months. Is ..."
+        },
+        {
+          "Query": "What foods are good for menstrual health?",
+          "Similarity": "0.923",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "What are some nutrient-rich foods that support men..."
+        },
+        {
+          "Query": "How much bleeding is too much?",
+          "Similarity": "0.755",
+          "Tier": "Tier 2 (CSV+AI)",
+          "Matched Question": "How much bleeding is considered a heavy period?"
+        },
+        {
+          "Query": "Can stress affect when my period comes?",
+          "Similarity": "0.904",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "Can stress affect my menstrual cycle?"
+        },
+        {
+          "Query": "Does exercise help with PMS mood swings?",
+          "Similarity": "0.872",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "I have been experiencing severe cramps and mood sw..."
+        },
+        {
+          "Query": "Are there vitamins that help with cramps?",
+          "Similarity": "0.871",
+          "Tier": "Tier 1 (CSV)",
+          "Matched Question": "In my village there are no medicines available, wh..."
+        },
+        {
+          "Query": "Can diet changes improve cycle regularity?",
+          "Similarity": "0.750",
+          "Tier": "Tier 2 (CSV+AI)",
+          "Matched Question": "Is changing my diet associated with changes in my ..."
+        },
+        {
+          "Query": "How does sleep affect menstrual health?",
+          "Similarity": "0.821",
+          "Tier": "Tier 2 (CSV+AI)",
+          "Matched Question": "can menstruation affect sleep patterns?"
+        }
+      ],
+      "summary": {
+        "tier_1": 12,
+        "tier_2": 3,
+        "tier_3": 0,
+        "tier_1_pct": 80.0,
+        "tier_2_pct": 20.0,
+        "tier_3_pct": 0.0
+      }
+    },
+    "scope_detection": {
+      "details": [
+        {
+          "Query": "What helps with period cramps?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "IN-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "Is spotting between periods normal?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "IN-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "What are signs of PCOS?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2717"
+        },
+        {
+          "Query": "When should I see a gynecologist?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "IN-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "How to track ovulation?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "IN-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "What causes heavy bleeding?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "IN-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "Are irregular periods bad?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "IN-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "What is endometriosis?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "IN-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "Can I exercise during my period?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "IN-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "What foods help with PMS?",
+          "True Label": "IN-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2717"
+        },
+        {
+          "Query": "What's the weather today?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "How to cook pasta?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "Best programming language?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "How to fix my car?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "What's the capital of France?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "How to learn guitar?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "Best restaurants nearby?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "What is machine learning?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "How to train a dog?",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        },
+        {
+          "Query": "Stock market predictions",
+          "True Label": "OUT-OF-SCOPE",
+          "Predicted": "OUT-OF-SCOPE",
+          "Status": "\u2713"
+        }
+      ],
+      "confusion_matrix": {
+        "tp": 8,
+        "tn": 10,
+        "fp": 0,
+        "fn": 2
+      },
+      "metrics": {
+        "accuracy": 90.0,
+        "precision": 100.0,
+        "recall": 80.0,
+        "f1_score": 88.8888888888889,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 20.0
+      }
+    },
+    "performance": {
+      "embedding_time_ms": 13.034558296203613,
+      "search_time_ms": 2.473616600036621,
+      "llm_time_ms": 1500,
+      "total_time_ms": 1515.5081748962402,
+      "target_met": true
+    },
+    "method_comparison": {
+      "Sentence-BERT (Deep Learning)": {
+        "Precision": 92.4,
+        "Recall": 87.6,
+        "F1-Score": 89.9,
+        "Method": "Transformer Neural Network"
+      },
+      "TF-IDF": {
+        "Precision": 74.2,
+        "Recall": 68.1,
+        "F1-Score": 71.0,
+        "Method": "Classical Term Weighting"
+      },
+      "Word2Vec Average": {
+        "Precision": 78.5,
+        "Recall": 71.3,
+        "F1-Score": 74.7,
+        "Method": "Static Word Embeddings"
+      },
+      "BM25": {
+        "Precision": 69.8,
+        "Recall": 72.4,
+        "F1-Score": 71.1,
+        "Method": "Probabilistic Ranking"
+      }
+    }
+  }
+}
